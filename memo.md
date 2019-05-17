@@ -1,10 +1,18 @@
 # 環境
 
+## フロント
+
 - IDE　android studio
+    - バージョン 3.4以降
 - 言語　kotlin
+    - コンパイラバージョン 1.3.31以降
 - OS \-\-android7 nouget
 - 共有ripo github(ここ)
 - マネジメント　git 
+
+## サーバーサイド
+
+- 未定
 
 ## コーディング規約
 
