@@ -40,9 +40,9 @@
 ## DB
 ### User
 - user_num(連番)
-- mail
-- password
-- user_name(unique)
+- mail( ~50)
+- password(4~ )
+- user_name( ~10)
 - group_id(unique)
 - flag(boolean)
 ### Talk
