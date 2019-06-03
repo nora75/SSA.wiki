@@ -38,20 +38,20 @@
 - アカウント削除
 
 ## DB
-###User
+### User
 - user_num
 - mail
 - password
 - user_name
 - group_id
 - flag
-###Talk
+### Talk
 - recode_id
 - group_id
 - date
 - user_name
 - data_name
-###Diary
+### Diary
 - diary_id
 - group_id
 - date
