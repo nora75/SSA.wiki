@@ -46,7 +46,7 @@
 - group_id(unique)
 - flag(boolean)
 ### Talk
-- recode_id(連番)
+- record_id(連番)
 - group_id(外部)
 - date
 - user_name
