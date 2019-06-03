@@ -38,10 +38,24 @@
 - アカウント削除
 
 ## DB
-### User
-- e-mail
+###User
+- user_num
+- mail
 - password
-- ユーザ名(表示に使用)
-- ID(連番、DB内部での管理用に)
-- GroupID(連携用のID,CRCチェック等で不正利用防止)
-- flag(登録、未登録の判定用)
+- user_name
+- group_id
+- flag
+###Talk
+- recode_id
+- group_id
+- date
+- user_name
+- data_name
+###Diary
+- diary_id
+- group_id
+- date
+- user_name
+- title
+- img_name
+- text
