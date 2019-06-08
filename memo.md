@@ -58,25 +58,36 @@ https://serverip:8000
 - GroupID作成(削除は不可)
 - アカウント削除(仮)
 
-## DB
+## DB(内部)
 ### User
-- user_num(連番)
-- mail( ~50)
-- password(4~ )
-- user_name( ~10)
-- group_id(unique)
 - flag(boolean)
+
+##DB(鯖)
+### User
+- _id(mongoくん自動割当)
+- user_id(任意,unique)
+- user_name( ~10)
+- mail( ~50)
+- password(4~)
+
 ### Talk
+- _id
 - record_id(連番)
-- group_id(外部)
+- to_user_name
+- from_user_name
 - date
-- user_name
-- path_name(がんばる)
+- audio_name
+
 ### Diary
+- _id
 - diary_id(連番)
-- group_id(外部)
-- date
 - user_name
+- date
 - title
 - img_name
 - text
+
+### Group
+- _id
+- group_id(ランダム英数8文字)
+- user_id
