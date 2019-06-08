@@ -15,6 +15,9 @@
 - golang
     - goa
 - GCP
+- AWS
+
+https://serverip:8000
 
 ## コーディング規約
 
