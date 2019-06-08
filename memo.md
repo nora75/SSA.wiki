@@ -60,6 +60,8 @@ https://serverip:8000
 
 ## DB(内部)
 ### User
+- user_id
+- group_id
 - flag(boolean)
 
 ## DB(鯖)
@@ -69,25 +71,22 @@ https://serverip:8000
 - user_name( ~10)
 - mail( ~50)
 - password(4~)
+- group_id(ランダム英数8文字)
 
 ### Talk
 - _id
-- record_id(連番)
-- to_user_name
-- from_user_name
+- group_id(検索用)
+- user_name(アップロード者)
 - date
 - audio_name
 
 ### Diary
 - _id
-- diary_id(連番)
+- group_id
 - user_name
 - date
 - title
 - img_name
 - text
 
-### Group
-- _id
-- group_id(ランダム英数8文字)
-- user_id
+
