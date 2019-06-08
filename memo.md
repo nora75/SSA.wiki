@@ -62,7 +62,7 @@ https://serverip:8000
 ### User
 - flag(boolean)
 
-##DB(鯖)
+## DB(鯖)
 ### User
 - _id(mongoくん自動割当)
 - user_id(任意,unique)
