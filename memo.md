@@ -67,7 +67,7 @@ https://serverip:8000
 ## DB(鯖)
 ### User
 - _id(mongoくん自動割当)
-- user_id(任意,unique)
+- user_id(連番,unique)
 - user_name( ~10)
 - mail( ~50)
 - password(4~)
