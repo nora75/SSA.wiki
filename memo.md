@@ -84,6 +84,7 @@ https://serverip:8000
 - _id
 - group_id
 - user_name
+- diary_name
 - date
 - title
 - img_name
