@@ -1,0 +1,40 @@
+# APIの定義
+ていうか自動生成されるんだけど草案ではい。
+- 登録
+    - /Register
+        - user_name
+        - password
+        - mail
+            - SSL/TLSにより問題無しかと。
+        - group_id
+            - 任意
+- ログイン
+    - /Login
+        - mail
+        - password
+        - BASIC認証
+            - ※SSL/TLSにより問題無しかと。マンインミドルは知らない。
+            - これにより他のデータのやりとりが出来ないなら別途下記のグループに参加を呼び出して。
+        - group_id
+            - 任意
+- グループに参加
+    - /Join
+        - id
+        - group_id
+- データの保存
+    - /Save
+        - id
+        - group_id
+        - data_name
+        - Data
+            - データの送受信どうしようかというかどうやって実装するの?問題。
+- データのピックアップ
+    - /PickUp
+        - id
+        - group_id
+        - data_name
+- グループID付与
+    - /Generate
+        - id
+        - mail
+            - 正当性の検証にmailを使用しようかと。別案もあり。
