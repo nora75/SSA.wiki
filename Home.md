@@ -6,4 +6,4 @@ Welcome to the SSA wiki!
 - [proposal](proposal) 機能提案の提案書。
 - [怪文](怪文) DB。
 - [確定の機能追加](確定の機能追加) 確定の機能追加。
-
+- [api](api) APIの定義書。あくまで草案。
