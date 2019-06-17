@@ -61,6 +61,8 @@ https://serverip:8000
 ## DB(内部)
 ### User
 - user_id
+- user_name
+- mail
 - group_id
 
 ## DB(鯖)
