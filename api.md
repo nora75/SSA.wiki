@@ -8,6 +8,10 @@
             - SSL/TLSにより問題無しかと。
         - group_id
             - 任意
+        - generate_group_id
+    - 戻り
+        - user_id
+        - 成功可否
 - ログイン
     - /Login
         - mail
@@ -15,31 +19,36 @@
         - BASIC認証
             - ※SSL/TLSにより問題無しかと。マンインミドルは知らない。
             - これにより他のデータのやりとりが出来ないなら別途下記のグループに参加を呼び出して。
-        - group_id
-            - 任意
-- グループに参加
-    - /Join_group
+    - 戻り
+        - 成功可否
+- グループの変更
+    - /Change_group
         - id
         - mail
         - group_id
+    - 戻り
+        - 成功可否
 - ユーザーの削除
     - /Delete_user
         - id
         - mail
+    - 戻り
+        - 成功可否
 - データの保存
     - /Save
         - id
         - group_id
         - data_name
+        - data_type
         - Data
             - データの送受信どうしようかというかどうやって実装するの?問題。
+            - multipart/form-dataを使用してデータの送受信。
+    - 戻り
+        - 成功可否
 - データのピックアップ
     - /Pick_up
         - id
         - group_id
         - data_name
-- グループID付与
-    - /Generate
-        - id
-        - mail
-            - 正当性の検証にmailを使用しようかと。別案もあり。
+    - 戻り
+        - 成功可否
