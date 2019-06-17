@@ -66,28 +66,27 @@ https://serverip:8000
 
 ## DB(鯖)
 ### User
-- _id(mongoくん自動割当)
 - user_id(連番,unique)
-- user_name( ~10)
-- mail( ~50)
+- user_name(~10)
+- mail(~50)
 - password(4~)
 - group_id(ランダム英数8文字)
+- flag(boolean,有効性の判定用)
 
 ### Talk
-- _id
+- talk_id(unique)
 - group_id(検索用)
 - user_name(アップロード者)
-- date
-- audio_name
+- date(見る/聞く画面用)
+- talk_name(データの名前)
+- data_type(データの種類の判定用,音声0,日記1)
 
 ### Diary
-- _id
-- group_id
-- user_name
-- diary_name
-- date
-- title
-- img_name
-- text
-
-
+- diary_id(unique)
+- group_id(検索用)
+- user_name(アップロード者)
+- diary_name(データの名前)
+- date(見る/聞く画面用)
+- title(見る/聞く画面用)
+- img_name(見る/聞く画面用)
+- data_type(データの種類の判定用,音声0,日記1)
