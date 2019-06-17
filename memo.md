@@ -62,7 +62,6 @@ https://serverip:8000
 ### User
 - user_id
 - group_id
-- flag(boolean)
 
 ## DB(鯖)
 ### User
