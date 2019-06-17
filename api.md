@@ -18,9 +18,14 @@
         - group_id
             - 任意
 - グループに参加
-    - /Join
+    - /Join_group
         - id
+        - mail
         - group_id
+- ユーザーの削除
+    - /Delete_user
+        - id
+        - mail
 - データの保存
     - /Save
         - id
@@ -29,7 +34,7 @@
         - Data
             - データの送受信どうしようかというかどうやって実装するの?問題。
 - データのピックアップ
-    - /PickUp
+    - /Pick_up
         - id
         - group_id
         - data_name
