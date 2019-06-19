@@ -7,3 +7,4 @@ Welcome to the SSA wiki!
 - [怪文](怪文) DB。
 - [確定の機能追加](確定の機能追加) 確定の機能追加。
 - [api](api) APIの定義書。あくまで草案。
+- [giziroku](giziroku) 議事録はここ。
