@@ -1,56 +1,97 @@
 # APIの定義
 ていうか自動生成されるんだけど草案ではい。
+特筆しない限りGETになる。  
 - 登録
-    - /Register
+    - POST
+    - /Registeration
         - user_name
         - password
         - mail
-            - SSL/TLSにより問題無しかと。
         - group_id
             - 任意
-        - generate_group_id
     - 戻り
-        - user_id
-        - 成功可否
+        - id
+        - group_id
+            - group_idが指定されていない場合に生成され返る
+    - リスポンス
+        - 200 StatusOK
+        - 404 Invalid Group ID
+        - 400 The user already exists
+        - 400 Invalid Request
 - ログイン
+    - POST
     - /Login
         - mail
         - password
-        - BASIC認証
-            - ※SSL/TLSにより問題無しかと。マンインミドルは知らない。
-            - これにより他のデータのやりとりが出来ないなら別途下記のグループに参加を呼び出して。
-    - 戻り
-        - 成功可否
+    - リスポンス
+        - 202 StatusOK
+        - 404 Invalid Group ID
+        - 400 Invalid Request
 - グループの変更
-    - /Change_group
-        - id
-        - mail
+    - POST
+    - /{id}
+        - password
         - group_id
-    - 戻り
-        - 成功可否
+    - リスポンス
+        - 200 StatusOK
+        - 404 Invalid Group ID
+        - 400 Invalid Request
 - ユーザーの削除
-    - /Delete_user
+    - DELETE
+    - /{id}
+        - password
+    - リスポンス
+        - 202 StatusOK
+        - 404 Invalid Group ID
+        - 400 Invalid Request
+- データのリストの取得
+    - GET
+    - /{group_id}
         - id
-        - mail
     - 戻り
-        - 成功可否
+        - データのリスト
+            - data_type
+            - data_name
+		    - title
+		    - date_time
+		    - user_name
+    - リスポンス
+        - 200 StatusOK
+        - 404 Invalid Group ID
+        - 400 Invalid Request
 - データの保存
-    - /Save
+    - POST
+    - /{group_id}
         - id
-        - group_id
         - data_name
         - data_type
         - Data
-            - データの送受信どうしようかというかどうやって実装するの?問題。
             - multipart/form-dataを使用してデータの送受信。
-    - 戻り
-        - 成功可否
+        - title
+            - 任意
+        - image_name
+            - 任意
+        - Data
+            - multipart/form-dataを使用してデータの送受信。
+            - 任意
+    - リスポンス
+        - 200 StatusOK
+        - 404 Invalid Group ID
+        - 400 Invalid Request
 - データのピックアップ
-    - /Pick_up
+    - GET
+    - /{group_id}
         - id
-        - group_id
         - data_name
+        - data_type
     - 戻り
-        - 成功可否
+        - データ
+        - title
+        - image_name
+        - Imageデータ
+    - リスポンス
+        - 200 StatusOK
+        - 404 Invalid Group ID
+        - 400 Invalid Request
 ## 提案事項
 各種処理には認証がいるようにする、もしくは有効性のチェックにする。  
