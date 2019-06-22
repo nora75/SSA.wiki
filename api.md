@@ -29,7 +29,7 @@
         - 400 Invalid Request
 - グループの変更
     - POST
-    - /{id}
+    - /users/{id}
         - password
         - group_id
     - リスポンス
@@ -38,7 +38,7 @@
         - 400 Invalid Request
 - ユーザーの削除
     - DELETE
-    - /{id}
+    - /users/{id}
         - password
     - リスポンス
         - 202 StatusOK
@@ -46,7 +46,7 @@
         - 400 Invalid Request
 - データのリストの取得
     - GET
-    - /{group_id}
+    - /group/{group_id}
         - id
     - 戻り
         - データのリスト
@@ -61,7 +61,7 @@
         - 400 Invalid Request
 - データの保存
     - POST
-    - /{group_id}
+    - /group/{group_id}
         - id
         - data_name
         - data_type
@@ -80,7 +80,7 @@
         - 400 Invalid Request
 - データのピックアップ
     - GET
-    - /{group_id}
+    - /group/{group_id}
         - id
         - data_name
         - data_type
@@ -93,5 +93,3 @@
         - 200 StatusOK
         - 404 Invalid Group ID
         - 400 Invalid Request
-## 提案事項
-各種処理には認証がいるようにする、もしくは有効性のチェックにする。  
