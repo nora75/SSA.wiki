@@ -71,24 +71,27 @@
             - 任意
         - image_name
             - 任意
-        - Data
+        - Image
             - multipart/form-dataを使用してデータの送受信。
             - 任意
+            - 画像データ
     - リスポンス
         - 200 StatusOK
         - 404 Invalid Group ID
         - 400 Invalid Request
 - データのピックアップ
     - GET
-    - /group/{group_id}
+    - /group/{group_id}/{data_type}
         - id
         - data_name
-        - data_type
     - 戻り
         - データ
         - title
+            - 状況に応じて
         - image_name
+            - 状況に応じて
         - Imageデータ
+            - 状況に応じて
     - リスポンス
         - 200 StatusOK
         - 404 Invalid Group ID
