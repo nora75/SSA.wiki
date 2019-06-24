@@ -9,10 +9,12 @@
         - mail
         - group_id
             - 任意
+            - 無い場合は、送信しない
     - 戻り
         - id
         - group_id
             - group_idが指定されていない場合に生成され返る
+            - 指定してあるならば、オウム返し
     - リスポンス
         - 200 StatusOK
         - 404 Invalid Group ID
@@ -23,8 +25,11 @@
     - /Login
         - mail
         - password
+    - 戻り
+        - boolean
+            - 成功時のみtrueが返ります
     - リスポンス
-        - 202 StatusOK
+        - 200 StatusOK
         - 404 Invalid Group ID
         - 400 Invalid Request
 - グループの変更
@@ -32,6 +37,9 @@
     - /users/{id}
         - password
         - group_id
+    - 戻り
+        - boolean
+            - 成功時のみtrueが返ります
     - リスポンス
         - 200 StatusOK
         - 404 Invalid Group ID
@@ -40,6 +48,9 @@
     - DELETE
     - /users/{id}
         - password
+    - 戻り
+        - boolean
+            - 成功時のみtrueが返ります
     - リスポンス
         - 202 StatusOK
         - 404 Invalid Group ID
@@ -75,6 +86,9 @@
             - multipart/form-dataを使用してデータの送受信。
             - 任意
             - 画像データ
+    - 戻り
+        - boolean
+            - 成功時のみtrueが返ります
     - リスポンス
         - 200 StatusOK
         - 404 Invalid Group ID
