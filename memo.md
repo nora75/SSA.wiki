@@ -65,14 +65,11 @@ https://serverip:8000
 - mail
 - group_id
 
-### Talk
-- date
-- audio_name
-
-### Diary
+### Data
+- data_id
 - date
 - title
-- img_name
+- path_name
 - text
 
 ## database.kt
