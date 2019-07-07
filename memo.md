@@ -72,17 +72,6 @@ https://serverip:8000
 - path_name
 - text
 
-## database.kt
-### DBControllerクラス
-- createTable
-> 名前の通り。引数なし。
-
-### InsertDataクラス
-- insertUserData(int,str,str,str)
-- insertTalkData(int,str)
-> date型対応してなかったからint
-- insertDiaryData(int,str,str,str)
-
 ## DB(鯖)
 ### User
 - user_id(連番,unique)
