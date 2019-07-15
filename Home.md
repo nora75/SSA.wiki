@@ -8,3 +8,4 @@ Welcome to the SSA wiki!
 - [確定の機能追加](確定の機能追加) 確定の機能追加。
 - [api](api) APIの定義書。あくまで草案。
 - [giziroku](giziroku) 議事録はここ。
+- [server](server) サーバーについて、起動方法等。
