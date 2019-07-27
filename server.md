@@ -19,10 +19,12 @@ cd /home/NORA/go/src/SSAServer
 - 500Mを越える
 - 120日経過した
 
+↓の方のコマンドは常時監視  
 ```sh
-tail /home/NORA/log/ssa.log
+tail /home/NORA/go/src/SSAServer/log/ssa.log
+tail -f /home/NORA/go/src/SSAServer/log/ssa.log
 ```
-ファイルが送られていたら。  
+ファイルが送られていたら下記にファイルの内容が出力されている筈なので確認する。  
 ```sh
 cat /home/NORA/go/src/SSAServer/testhoge
 ```
